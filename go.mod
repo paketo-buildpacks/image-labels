@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	github.com/buildpacks/libcnb/v2 v2.1.0
 	github.com/onsi/gomega v1.44.0
-	github.com/paketo-buildpacks/libpak/v2 v2.2.0
+	github.com/paketo-buildpacks/libpak/v2 v2.3.0
 	github.com/sclevine/spec v1.4.0
 )
 
@@ -22,6 +22,6 @@ require (
 	github.com/mitchellh/hashstructure/v2 v2.0.2 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/net v0.63.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
